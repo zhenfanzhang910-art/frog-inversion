@@ -1,0 +1,8 @@
+# 项目实测环境：Python 3.11.7 / Windows 10，CPU-only
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.2.2
+matplotlib==3.8.0
+# 实测为 2.14.1+cpu（CPU 版）；>=2.0 均可运行
+torch>=2.0

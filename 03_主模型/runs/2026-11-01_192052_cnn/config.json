@@ -1,0 +1,13 @@
+{
+  "model": "cnn",
+  "params": 60549,
+  "snr_min": 0,
+  "epochs": 25,
+  "bs": 64,
+  "lr": 0.001,
+  "seed": 42,
+  "lambda_cls": 0.5,
+  "n_train": 16000,
+  "n_val": 2000,
+  "no_log": true
+}

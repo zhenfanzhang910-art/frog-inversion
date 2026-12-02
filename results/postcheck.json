@@ -1,0 +1,77 @@
+{
+  "run": "runs\\2026-10-30_222105_cnn",
+  "confusion_40db": [
+    [
+      657,
+      0,
+      2
+    ],
+    [
+      0,
+      624,
+      54
+    ],
+    [
+      115,
+      9,
+      539
+    ]
+  ],
+  "f1_40db": [
+    0.918,
+    0.952,
+    0.857
+  ],
+  "acc_40db": 0.91,
+  "tau_range_40db": [
+    24.6,
+    155.6
+  ],
+  "cabs_range_40db": [
+    0.23,
+    4.27
+  ],
+  "tau_out_of_prior_40db": 0.027,
+  "cabs_out_of_prior_40db": 0.005,
+  "truncation_groups": {
+    "低截断（<中位数）": {
+      "n": 1000,
+      "lost_mean": 0.03,
+      "tau_mae": 4.78,
+      "acc": 0.926
+    },
+    "中": {
+      "n": 800,
+      "lost_mean": 6.43,
+      "tau_mae": 3.36,
+      "acc": 0.944
+    },
+    "高截断（>90%分位）": {
+      "n": 200,
+      "lost_mean": 31.08,
+      "tau_mae": 2.8,
+      "acc": 0.695
+    }
+  },
+  "in_prior": {
+    "n": 1443,
+    "frac": 0.722,
+    "tau_mae": 4.14,
+    "cabs_mae": 0.17,
+    "acc": 0.94
+  },
+  "out_of_prior": {
+    "n": 557,
+    "frac": 0.279,
+    "tau_mae": 3.69,
+    "acc": 0.831
+  },
+  "clamp_effect": {
+    "tau_mae_raw": 4.01,
+    "tau_mae_clamped": 3.97,
+    "cabs_mae_raw": 0.4,
+    "cabs_mae_clamped": 0.4
+  },
+  "clean_tau_mae": 14.67,
+  "clean_acc": 0.703
+}
