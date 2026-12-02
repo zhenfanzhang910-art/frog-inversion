@@ -1,0 +1,6 @@
+01_仿真器/data/*.npz
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
